@@ -35,3 +35,5 @@ Control your Epson projector from your phone using an ESP8266 and an IR LED. No 
 ## 💡 Features
 *   **Auto Power-Off:** The POWER button automatically sends the signal twice with a 1-second pause to confirm the projector's "Power Off?" prompt.
 *   **Custom Hex Box:** Need a button that isn't there? Type the hex code in the Custom box at the bottom of the web page to test it.
+
+for more info, check out on my video https://youtu.be/hu7Hl1zTdBs?si=hGLwKJOiyrTGjdcl
