@@ -32,7 +32,6 @@ Control your Epson projector from your phone using an ESP8266 and an IR LED. No 
 2.  Open your phone's web browser and go to: **`192.168.4.1`**
 3.  Point the IR LED at the projector and tap the buttons on your screen!
 
-for more info, check out my youtube vid https://youtu.be/VjHs3f0p46w?si=5WdNxC1BvGAEfZfe
 
 ## 💡 Features
 *   **Auto Power-Off:** The POWER button automatically sends the signal twice with a 1-second pause to confirm the projector's "Power Off?" prompt.
